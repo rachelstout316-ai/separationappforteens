@@ -1,0 +1,16 @@
+{
+  "name": "Should I Separate?",
+  "short_name": "Separate?",
+  "description": "A strict-source biblical separation guide for teens.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#243b53",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
